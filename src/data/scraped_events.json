@@ -26,7 +26,7 @@
   {
     "id": 1115,
     "cat": "Culture",
-    "date": "Tomorrow",
+    "date": "Today",
     "title": "The Six - Reiner Holzemer",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
@@ -46,54 +46,6 @@
     "neighbourhood": "Centre",
     "desc": "Films",
     "_rawDate": "2026-12-20"
-  },
-  {
-    "id": 1258,
-    "cat": "Culture",
-    "date": "Today",
-    "title": "Barbara Forever - Brydie O'Connor",
-    "venue": "Bozar",
-    "addr": "Rue Ravenstein 23, 1000 Brussels",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 15,
-    "emoji": "🏛️",
-    "color": "#E76F51",
-    "tags": [
-      "Drinks",
-      "Social"
-    ],
-    "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/barbara-forever-brydie-oconnor",
-    "lat": 50.8445,
-    "lng": 4.3609,
-    "neighbourhood": "Centre",
-    "desc": "Films",
-    "_rawDate": "2026-12-19"
-  },
-  {
-    "id": 1293,
-    "cat": "Culture",
-    "date": "Today",
-    "title": "Congo Boy - Rafiki Fariala",
-    "venue": "Bozar",
-    "addr": "Rue Ravenstein 23, 1000 Brussels",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 14,
-    "emoji": "🏛️",
-    "color": "#E76F51",
-    "tags": [
-      "Cinema",
-      "Film"
-    ],
-    "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/congo-boy-rafiki-fariala",
-    "lat": 50.8445,
-    "lng": 4.3609,
-    "neighbourhood": "Centre",
-    "desc": "Films",
-    "_rawDate": "2026-12-19"
   },
   {
     "id": 1310,
@@ -122,7 +74,7 @@
   {
     "id": 1311,
     "cat": "Festival",
-    "date": "Next Week",
+    "date": "This Weekend",
     "title": "Festival Noël au Théâtre",
     "venue": "Various locations in the Brussels Capital Region",
     "addr": "Various locations in the Brussels Capital Region, Belgium",
@@ -142,31 +94,6 @@
     "neighbourhood": "Centre",
     "desc": "Sat 26 December — Wed 30 December Festival Noël au Théâtre FestivalVarious locations in the Brussels Capital Region View more",
     "_rawDate": "2026-12-26"
-  },
-  {
-    "id": 1389,
-    "cat": "Nightlife",
-    "date": "Tonight",
-    "title": "Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic",
-    "venue": "Fuse",
-    "addr": "Rue Blaes 208, 1000 Brussels",
-    "time": "23:00",
-    "startH": 23,
-    "endH": 26,
-    "emoji": "⚡",
-    "color": "#7B2FBE",
-    "tags": [
-      "Techno",
-      "Electronic",
-      "Nightlife"
-    ],
-    "source": "Fuse",
-    "officialEventLink": "https://www.fuse.be/events/fuse-presents-blawan-speedy-j-vladimir-ivkovic",
-    "lat": 50.8365,
-    "lng": 4.3435,
-    "neighbourhood": "Marolles",
-    "desc": "Sat 19 December Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic ClubbingFuse View more",
-    "_rawDate": "2026-12-19"
   },
   {
     "id": 1420,
@@ -191,30 +118,6 @@
     "neighbourhood": "Centre",
     "desc": "Until Thu 31 December Visit of the Erasmushouse and the Beguinage €6",
     "_rawDate": "2026-12-31"
-  },
-  {
-    "id": 1430,
-    "cat": "Culture",
-    "date": "Today",
-    "title": "75 Years of Ferrari in Belgium – A Love Story",
-    "venue": "Autoworld",
-    "addr": "Autoworld, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎨",
-    "color": "#E76F51",
-    "tags": [
-      "Culture",
-      "Art"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/en/visitors/agenda/event-detail.75-Years-of-Ferrari-in-Belgium-A-Love-Story.5700029476",
-    "lat": 50.8394571,
-    "lng": 4.3935541,
-    "neighbourhood": "Centre",
-    "desc": "Sat 19 December 2026 — Sun 28 February 2027 75 Years of Ferrari in Belgium – A Love Story €19.5 ExhibitionsAutoworld View more",
-    "_rawDate": "2026-12-19"
   },
   {
     "id": 1462,
@@ -317,7 +220,7 @@
   {
     "id": 1553,
     "cat": "Nightlife",
-    "date": "Next Week",
+    "date": "This Weekend",
     "title": "Fuse presents: Imprint night w/ Deniro, Markus Suckut, Border One & Downside",
     "venue": "Fuse",
     "addr": "Rue Blaes 208, 1000 Brussels",
@@ -391,7 +294,7 @@
   {
     "id": 1796,
     "cat": "Culture",
-    "date": "Tomorrow",
+    "date": "Today",
     "title": "Douglas Gordon by Douglas Gordon - Finlay Pretsell",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
@@ -439,7 +342,7 @@
   {
     "id": 1871,
     "cat": "Arts",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Wildwood",
     "venue": "Cinéma Aventure",
     "addr": "Cinéma Aventure, Belgium",
@@ -554,84 +457,12 @@
     "lng": 4.3609,
     "neighbourhood": "Centre",
     "desc": "Films",
-    "_rawDate": "2026-12-27"
-  },
-  {
-    "id": 1921,
-    "cat": "Festival",
-    "date": "Today",
-    "title": "7 PAS Trois lieux. Des rencontres. Un même mouvement",
-    "venue": "Intercult77",
-    "addr": "Intercult77, Belgium",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 22,
-    "emoji": "🎉",
-    "color": "#F4A261",
-    "tags": [
-      "Festival",
-      "Outdoors"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.7-PAS-Trois-lieux-Des-rencontres-Un-meme-mouvement.5700029739",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Sat 19 December 7 PAS Trois lieux. Des rencontres. Un même mouvement Free FestivalIntercult77 View more",
-    "_rawDate": "2026-12-19"
-  },
-  {
-    "id": 1945,
-    "cat": "Music",
-    "date": "Tonight",
-    "title": "Christmas Carols",
-    "venue": "La Monnaie",
-    "addr": "La Monnaie, Belgium",
-    "time": "20:00",
-    "startH": 20,
-    "endH": 23,
-    "emoji": "🎵",
-    "color": "#8E7DBE",
-    "tags": [
-      "Concert",
-      "Live Music"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Christmas-Carols.591053",
-    "lat": 50.8496004,
-    "lng": 4.3542408,
-    "neighbourhood": "Centre",
-    "desc": "Until Sat 19 December Christmas Carols ConcertLa Monnaie View more",
-    "_rawDate": "2026-12-19"
-  },
-  {
-    "id": 1953,
-    "cat": "Food & Drink",
-    "date": "Today",
-    "title": "Sassy Cabaret de Noël",
-    "venue": "Le 140",
-    "addr": "Le 140, Belgium",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 20,
-    "emoji": "🍹",
-    "color": "#F4C87A",
-    "tags": [
-      "Drinks",
-      "Social"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Sassy-Cabaret-de-Noel.5700025016",
-    "lat": 50.8520394,
-    "lng": 4.396003,
-    "neighbourhood": "Centre",
-    "desc": "Until Sat 19 December Sassy Cabaret de Noël €25 ShowLe 140 View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-01-07"
   },
   {
     "id": 1958,
     "cat": "Market",
-    "date": "Tomorrow",
+    "date": "Today",
     "title": "Village de Noël",
     "venue": "Place Saint-Lambert",
     "addr": "Place Saint-Lambert, Belgium",
@@ -655,7 +486,7 @@
   {
     "id": 1959,
     "cat": "Market",
-    "date": "Tomorrow",
+    "date": "Today",
     "title": "Anderlecht Christmas Market",
     "venue": "Place de la Vaillance",
     "addr": "Place de la Vaillance, Belgium",
@@ -677,7 +508,103 @@
     "_rawDate": "2026-12-20"
   },
   {
-    "id": 1960,
+    "id": 1972,
+    "cat": "Culture",
+    "date": "Tonight",
+    "title": "Rumba Na Lola",
+    "venue": "Bozar",
+    "addr": "Rue Ravenstein 23, 1000 Brussels",
+    "time": "20:00",
+    "startH": 20,
+    "endH": 23,
+    "emoji": "🏛️",
+    "color": "#E76F51",
+    "tags": [
+      "Concert",
+      "Live Music"
+    ],
+    "source": "Bozar",
+    "officialEventLink": "https://www.bozar.be/en/calendar/rumba-na-lola-0",
+    "lat": 50.8445,
+    "lng": 4.3609,
+    "neighbourhood": "Centre",
+    "desc": "Until Sun 20 December Rumba Na Lola ConcertBozar - Centre for Fine Arts View more",
+    "_rawDate": "2026-12-20"
+  },
+  {
+    "id": 1986,
+    "cat": "Music",
+    "date": "Tonight",
+    "title": "The Lord of the Rings: The Fellowship of the Ring in Concert - #1",
+    "venue": "Forest National",
+    "addr": "Forest National, Belgium",
+    "time": "20:00",
+    "startH": 20,
+    "endH": 23,
+    "emoji": "🎵",
+    "color": "#8E7DBE",
+    "tags": [
+      "Concert",
+      "Live Music"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.The-Lord-of-the-Rings-The-Fellowship-of-the-Ring-in-Concert-1.596020",
+    "lat": 50.8096462,
+    "lng": 4.3260748,
+    "neighbourhood": "Centre",
+    "desc": "Until Sun 20 December The Lord of the Rings: The Fellowship of the Ring in Concert - #1 ConcertForest National View more",
+    "_rawDate": "2026-12-20"
+  },
+  {
+    "id": 1994,
+    "cat": "Market",
+    "date": "Today",
+    "title": "Marché des créateurs de la Ferme Rose - Uccle",
+    "venue": "La Ferme Rose - Maison des Cultures - Uccle",
+    "addr": "La Ferme Rose - Maison des Cultures - Uccle, Belgium",
+    "time": "10:00",
+    "startH": 10,
+    "endH": 17,
+    "emoji": "🛍️",
+    "color": "#F4C87A",
+    "tags": [
+      "Market",
+      "Outdoors"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Marche-des-createurs-de-la-Ferme-Rose-Uccle.5700029050",
+    "lat": 50.8038572,
+    "lng": 4.3477992,
+    "neighbourhood": "Centre",
+    "desc": "Until Sun 20 December Marché des créateurs de la Ferme Rose - Uccle Free Markets & flea marketsLa Ferme Rose - Maison des Cultures - Uccle View more",
+    "_rawDate": "2026-12-20"
+  },
+  {
+    "id": 1997,
+    "cat": "Arts",
+    "date": "Tomorrow",
+    "title": "Everybody Digs Bill Evans",
+    "venue": "Cinema Galeries",
+    "addr": "Cinema Galeries, Belgium",
+    "time": "11:00",
+    "startH": 11,
+    "endH": 18,
+    "emoji": "🎬",
+    "color": "#6C63FF",
+    "tags": [
+      "Cinema",
+      "Comedy"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Everybody-Digs-Bill-Evans.598362",
+    "lat": 50.847498,
+    "lng": 4.3545281,
+    "neighbourhood": "Centre",
+    "desc": "Until Mon 21 December Everybody Digs Bill Evans €10.2 CinemaCinema Galeries View more",
+    "_rawDate": "2026-12-21"
+  },
+  {
+    "id": 1998,
     "cat": "Music",
     "date": "Next Month",
     "title": "Carolina Deslandes",
@@ -702,7 +629,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 1961,
+    "id": 1999,
     "cat": "Music",
     "date": "Next Month",
     "title": "Gwenifer Raymond",
@@ -727,7 +654,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 1962,
+    "id": 2000,
     "cat": "Music",
     "date": "Next Month",
     "title": "Body Horror",
@@ -752,7 +679,7 @@
     "_rawDate": "2027-01-20"
   },
   {
-    "id": 1963,
+    "id": 2001,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Main Phase & Cormac",
@@ -777,7 +704,7 @@
     "_rawDate": "2027-01-15"
   },
   {
-    "id": 1964,
+    "id": 2002,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
@@ -802,7 +729,7 @@
     "_rawDate": "2027-01-16"
   },
   {
-    "id": 1965,
+    "id": 2003,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
@@ -827,7 +754,32 @@
     "_rawDate": "2027-01-22"
   },
   {
-    "id": 1966,
+    "id": 2004,
+    "cat": "Nightlife",
+    "date": "Next Month",
+    "title": "Fuse presents: Colin Benders (live all night long)",
+    "venue": "Fuse",
+    "addr": "Rue Blaes 208, 1000 Brussels",
+    "time": "23:00",
+    "startH": 23,
+    "endH": 26,
+    "emoji": "⚡",
+    "color": "#7B2FBE",
+    "tags": [
+      "Techno",
+      "Electronic",
+      "Nightlife"
+    ],
+    "source": "Fuse",
+    "officialEventLink": "https://www.fuse.be/events/fuse-presents-colin-benders-live-all-night-long",
+    "lat": 50.8365,
+    "lng": 4.3435,
+    "neighbourhood": "Marolles",
+    "desc": "Fuse presents: Colin Benders (live all night long) at Fuse.",
+    "_rawDate": "2027-01-23"
+  },
+  {
+    "id": 2005,
     "cat": "Culture",
     "date": "March",
     "title": "William Kentridge",
@@ -851,7 +803,7 @@
     "_rawDate": "2027-03-07"
   },
   {
-    "id": 1967,
+    "id": 2006,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Jean Brusselmans",
@@ -875,7 +827,7 @@
     "_rawDate": "2027-01-31"
   },
   {
-    "id": 1968,
+    "id": 2007,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Edith Dekyndt x Cristóbal Balenciaga",
@@ -899,7 +851,7 @@
     "_rawDate": "2027-01-31"
   },
   {
-    "id": 1969,
+    "id": 2008,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Central. Never Alone",
@@ -923,34 +875,10 @@
     "_rawDate": "2027-01-24"
   },
   {
-    "id": 1970,
-    "cat": "Culture",
-    "date": "Today",
-    "title": "Belgian National Orchestra: Winter Concert (6+)",
-    "venue": "Bozar",
-    "addr": "Rue Ravenstein 23, 1000 Brussels",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 14,
-    "emoji": "🎻",
-    "color": "#E76F51",
-    "tags": [
-      "Classical",
-      "Culture"
-    ],
-    "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/belgian-national-orchestra-winter-concert-6",
-    "lat": 50.8445,
-    "lng": 4.3609,
-    "neighbourhood": "Centre",
-    "desc": "Concerts",
-    "_rawDate": "2026-12-19"
-  },
-  {
-    "id": 1971,
+    "id": 2009,
     "cat": "Arts",
-    "date": "Today",
-    "title": "Dao - Alain Gomis",
+    "date": "Next Month",
+    "title": "Euphoria - Julian Rosefeldt",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
     "time": "11:00",
@@ -963,39 +891,15 @@
       "Film"
     ],
     "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/dao-alain-gomis",
+    "officialEventLink": "https://www.bozar.be/en/calendar/euphoria-julian-rosefeldt",
     "lat": 50.8445,
     "lng": 4.3609,
     "neighbourhood": "Centre",
     "desc": "Films",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-01-16"
   },
   {
-    "id": 1972,
-    "cat": "Music",
-    "date": "Tomorrow",
-    "title": "Rumba Na Lola",
-    "venue": "Bozar",
-    "addr": "Rue Ravenstein 23, 1000 Brussels",
-    "time": "20:00",
-    "startH": 20,
-    "endH": 23,
-    "emoji": "🎵",
-    "color": "#8E7DBE",
-    "tags": [
-      "Concert",
-      "Live Music"
-    ],
-    "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/rumba-na-lola-0",
-    "lat": 50.8445,
-    "lng": 4.3609,
-    "neighbourhood": "Centre",
-    "desc": "Until Sun 20 December Rumba Na Lola ConcertBozar - Centre for Fine Arts View more",
-    "_rawDate": "2026-12-20"
-  },
-  {
-    "id": 1973,
+    "id": 2010,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Up4North",
@@ -1019,7 +923,7 @@
     "_rawDate": "2027-01-04"
   },
   {
-    "id": 1974,
+    "id": 2011,
     "cat": "Music",
     "date": "Next Month",
     "title": "Brussels Jazz Festival 2027",
@@ -1043,7 +947,7 @@
     "_rawDate": "2027-01-14"
   },
   {
-    "id": 1975,
+    "id": 2012,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Gallé, Majorelle, Tiffany & Co. The Hannon Family Collection.",
@@ -1067,7 +971,7 @@
     "_rawDate": "2027-01-15"
   },
   {
-    "id": 1976,
+    "id": 2013,
     "cat": "Music",
     "date": "Next Month",
     "title": "Bandiet ! Bandiet ! Kids' festival",
@@ -1091,7 +995,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 1977,
+    "id": 2014,
     "cat": "Culture",
     "date": "Next Month",
     "title": "ceramic brussels",
@@ -1115,7 +1019,7 @@
     "_rawDate": "2027-01-20"
   },
   {
-    "id": 1978,
+    "id": 2015,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Ula Sickle",
@@ -1139,7 +1043,7 @@
     "_rawDate": "2027-01-21"
   },
   {
-    "id": 1979,
+    "id": 2016,
     "cat": "Culture",
     "date": "Next Month",
     "title": "PhotoBrussels Festival",
@@ -1163,7 +1067,7 @@
     "_rawDate": "2027-01-21"
   },
   {
-    "id": 1980,
+    "id": 2017,
     "cat": "Festival",
     "date": "Next Month",
     "title": "Total Immersion",
@@ -1187,7 +1091,7 @@
     "_rawDate": "2027-01-24"
   },
   {
-    "id": 1981,
+    "id": 2018,
     "cat": "Festival",
     "date": "Next Month",
     "title": "La Semaine du Son.Oor",
@@ -1211,7 +1115,7 @@
     "_rawDate": "2027-01-25"
   },
   {
-    "id": 1982,
+    "id": 2019,
     "cat": "Festival",
     "date": "February",
     "title": "Anima Festival",
@@ -1235,9 +1139,9 @@
     "_rawDate": "2027-02-19"
   },
   {
-    "id": 1983,
+    "id": 2020,
     "cat": "Music",
-    "date": "Tonight",
+    "date": "December",
     "title": "Impro 'Night Aladar",
     "venue": "Ancienne Belgique",
     "addr": "Ancienne Belgique, Belgium",
@@ -1256,12 +1160,12 @@
     "lng": 4.3492674,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Impro 'Night Aladar ConcertAncienne Belgique View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1984,
+    "id": 2021,
     "cat": "Music",
-    "date": "Tonight",
+    "date": "December",
     "title": "Tommigun",
     "venue": "Ancienne Belgique",
     "addr": "Ancienne Belgique, Belgium",
@@ -1280,12 +1184,12 @@
     "lng": 4.3492674,
     "neighbourhood": "Centre",
     "desc": "Sold out Sat 19 December Tommigun €17 ConcertAncienne Belgique View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1985,
+    "id": 2022,
     "cat": "Music",
-    "date": "Tonight",
+    "date": "December",
     "title": "Passi & Neg' Marrons",
     "venue": "Ancienne Belgique",
     "addr": "Ancienne Belgique, Belgium",
@@ -1304,15 +1208,15 @@
     "lng": 4.3492674,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Passi & Neg' Marrons €48 ConcertAncienne Belgique View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1986,
+    "id": 2023,
     "cat": "Music",
-    "date": "Tomorrow",
-    "title": "The Lord of the Rings: The Fellowship of the Ring in Concert - #1",
-    "venue": "Forest National",
-    "addr": "Forest National, Belgium",
+    "date": "December",
+    "title": "Christmas Carols",
+    "venue": "La Monnaie",
+    "addr": "La Monnaie, Belgium",
     "time": "20:00",
     "startH": 20,
     "endH": 23,
@@ -1323,17 +1227,17 @@
       "Live Music"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.The-Lord-of-the-Rings-The-Fellowship-of-the-Ring-in-Concert-1.596020",
-    "lat": 50.8096462,
-    "lng": 4.3260748,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Christmas-Carols.591053",
+    "lat": 50.8496004,
+    "lng": 4.3542408,
     "neighbourhood": "Centre",
-    "desc": "Until Sun 20 December The Lord of the Rings: The Fellowship of the Ring in Concert - #1 ConcertForest National View more",
-    "_rawDate": "2026-12-20"
+    "desc": "Fri 18 December — Sat 19 December Christmas Carols ConcertLa Monnaie View more",
+    "_rawDate": "2027-12-18"
   },
   {
-    "id": 1987,
+    "id": 2024,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "Nephtys x Jayy",
     "venue": "Cinema Nova",
     "addr": "Cinema Nova, Belgium",
@@ -1352,12 +1256,12 @@
     "lng": 4.3560893,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Nephtys x Jayy CinemaCinema Nova View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1988,
+    "id": 2025,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "CHAMAQUIANDO - SALSA NIGHT",
     "venue": "Brussels",
     "addr": "Brussels, Belgium",
@@ -1376,12 +1280,36 @@
     "lng": 4.3517,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December CHAMAQUIANDO - SALSA NIGHT",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1989,
+    "id": 2026,
+    "cat": "Nightlife",
+    "date": "December",
+    "title": "Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic",
+    "venue": "Fuse",
+    "addr": "Rue Blaes 208, 1000 Brussels",
+    "time": "23:00",
+    "startH": 23,
+    "endH": 26,
+    "emoji": "⚡",
+    "color": "#7B2FBE",
+    "tags": [
+      "Techno",
+      "Electronic"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Fuse-presents-Blawan-DJ-set-Speedy-J-and-Vladimir-Ivkovic.5700029115",
+    "lat": 50.8365,
+    "lng": 4.3435,
+    "neighbourhood": "Centre",
+    "desc": "Sat 19 December Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic ClubbingFuse View more",
+    "_rawDate": "2027-12-19"
+  },
+  {
+    "id": 2027,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "BIM’26 – Breeder: screening and conversation with Roman Selim Khereddine",
     "venue": "La Loge",
     "addr": "La Loge, Belgium",
@@ -1400,12 +1328,12 @@
     "lng": 4.365669,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December BIM’26 – Breeder: screening and conversation with Roman Selim Khereddine Free CinemaLa Loge View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1990,
+    "id": 2028,
     "cat": "Food & Drink",
-    "date": "Today",
+    "date": "December",
     "title": "Zinne Kabar",
     "venue": "Brussels",
     "addr": "Brussels, Belgium",
@@ -1424,12 +1352,12 @@
     "lng": 4.3517,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Zinne Kabar",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1991,
+    "id": 2029,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "Fjord",
     "venue": "Cinema Galeries",
     "addr": "Cinema Galeries, Belgium",
@@ -1448,12 +1376,12 @@
     "lng": 4.3545281,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Fjord €10.2 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1992,
+    "id": 2030,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "Du Fioul dans les Artères",
     "venue": "Flagey",
     "addr": "Flagey, Belgium",
@@ -1472,12 +1400,12 @@
     "lng": 4.372152,
     "neighbourhood": "Centre",
     "desc": "Next date: Sat 19 December Du Fioul dans les Artères €10.5 CinemaFlagey View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1993,
+    "id": 2031,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "Douglas Gordon by Douglas Gordon - Finlay Pretsell",
     "venue": "Bozar - Centre for Fine Arts",
     "addr": "Bozar - Centre for Fine Arts, Belgium",
@@ -1496,36 +1424,12 @@
     "lng": 4.3598098,
     "neighbourhood": "Centre",
     "desc": "Next date: Sat 19 December Douglas Gordon by Douglas Gordon - Finlay Pretsell CinemaBozar - Centre for Fine Arts View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1994,
-    "cat": "Market",
-    "date": "Tomorrow",
-    "title": "Marché des créateurs de la Ferme Rose - Uccle",
-    "venue": "La Ferme Rose - Maison des Cultures - Uccle",
-    "addr": "La Ferme Rose - Maison des Cultures - Uccle, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 17,
-    "emoji": "🛍️",
-    "color": "#F4C87A",
-    "tags": [
-      "Market",
-      "Outdoors"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Marche-des-createurs-de-la-Ferme-Rose-Uccle.5700029050",
-    "lat": 50.8038572,
-    "lng": 4.3477992,
-    "neighbourhood": "Centre",
-    "desc": "Until Sun 20 December Marché des créateurs de la Ferme Rose - Uccle Free Markets & flea marketsLa Ferme Rose - Maison des Cultures - Uccle View more",
-    "_rawDate": "2026-12-20"
-  },
-  {
-    "id": 1995,
+    "id": 2032,
     "cat": "Food & Drink",
-    "date": "Today",
+    "date": "December",
     "title": "Drum & Beer #48: Bass Festival La Source & Seka Bday Bash",
     "venue": "La Source Beer Co",
     "addr": "La Source Beer Co, Belgium",
@@ -1544,12 +1448,12 @@
     "lng": 4.3525,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December Drum & Beer #48: Bass Festival La Source & Seka Bday Bash Free ClubbingLa Source Beer Co View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1996,
+    "id": 2033,
     "cat": "Sports",
-    "date": "Today",
+    "date": "December",
     "title": "King Baudouin Stadium Tour",
     "venue": "Stade Roi Baudouin - Prosport Brussels",
     "addr": "Stade Roi Baudouin - Prosport Brussels, Belgium",
@@ -1568,36 +1472,36 @@
     "lng": 4.3341279,
     "neighbourhood": "Centre",
     "desc": "Sat 19 December King Baudouin Stadium Tour €14 Guided toursStade Roi Baudouin - Prosport Brussels View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 1997,
-    "cat": "Arts",
-    "date": "Next Week",
-    "title": "Everybody Digs Bill Evans",
-    "venue": "Cinema Galeries",
-    "addr": "Cinema Galeries, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
+    "id": 2034,
+    "cat": "Food & Drink",
+    "date": "December",
+    "title": "Sassy Cabaret de Noël",
+    "venue": "Le 140",
+    "addr": "Le 140, Belgium",
+    "time": "12:00",
+    "startH": 12,
+    "endH": 20,
+    "emoji": "🍹",
+    "color": "#F4C87A",
     "tags": [
-      "Cinema",
-      "Comedy"
+      "Drinks",
+      "Social"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Everybody-Digs-Bill-Evans.598362",
-    "lat": 50.847498,
-    "lng": 4.3545281,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Sassy-Cabaret-de-Noel.5700025016",
+    "lat": 50.8520394,
+    "lng": 4.396003,
     "neighbourhood": "Centre",
-    "desc": "Until Mon 21 December Everybody Digs Bill Evans €10.2 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-21"
+    "desc": "Fri 18 December — Sat 19 December Sassy Cabaret de Noël €25 ShowLe 140 View more",
+    "_rawDate": "2027-12-18"
   },
   {
-    "id": 1998,
+    "id": 2035,
     "cat": "Arts",
-    "date": "Today",
+    "date": "December",
     "title": "BIM’26 – Becoming the Ocean: Three evenings of film and conversation",
     "venue": "La Loge",
     "addr": "La Loge, Belgium",
@@ -1615,16 +1519,16 @@
     "lat": 50.8284386,
     "lng": 4.365669,
     "neighbourhood": "Centre",
-    "desc": "Until Sat 19 December BIM’26 – Becoming the Ocean: Three evenings of film and conversation Free CinemaLa Loge View more",
-    "_rawDate": "2026-12-19"
+    "desc": "Thu 17 December — Sat 19 December BIM’26 – Becoming the Ocean: Three evenings of film and conversation Free CinemaLa Loge View more",
+    "_rawDate": "2027-12-17"
   },
   {
-    "id": 1999,
+    "id": 2036,
     "cat": "Arts",
-    "date": "Today",
-    "title": "The Lost City of Z",
-    "venue": "Flagey",
-    "addr": "Flagey, Belgium",
+    "date": "December",
+    "title": "Congo Boy - Rafiki Fariala",
+    "venue": "Bozar - Centre for Fine Arts",
+    "addr": "Bozar - Centre for Fine Arts, Belgium",
     "time": "11:00",
     "startH": 11,
     "endH": 18,
@@ -1635,15 +1539,39 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.The-Lost-City-of-Z.597879",
-    "lat": 50.8278557,
-    "lng": 4.372152,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Congo-Boy-Rafiki-Fariala.596527",
+    "lat": 50.8436929,
+    "lng": 4.3598098,
     "neighbourhood": "Centre",
-    "desc": "Next date: Sat 19 December 2026 The Lost City of Z €10.5 CinemaFlagey View more",
-    "_rawDate": "2026-12-19"
+    "desc": "Fri 04 December — Sat 19 December Congo Boy - Rafiki Fariala CinemaBozar - Centre for Fine Arts View more",
+    "_rawDate": "2027-12-04"
   },
   {
-    "id": 2000,
+    "id": 2037,
+    "cat": "Festival",
+    "date": "December",
+    "title": "7 PAS Trois lieux. Des rencontres. Un même mouvement",
+    "venue": "Intercult77",
+    "addr": "Intercult77, Belgium",
+    "time": "12:00",
+    "startH": 12,
+    "endH": 22,
+    "emoji": "🎉",
+    "color": "#F4A261",
+    "tags": [
+      "Festival",
+      "Outdoors"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.7-PAS-Trois-lieux-Des-rencontres-Un-meme-mouvement.5700029739",
+    "lat": 50.8467,
+    "lng": 4.3525,
+    "neighbourhood": "Centre",
+    "desc": "Thu 17 December — Sat 19 December 7 PAS Trois lieux. Des rencontres. Un même mouvement Free FestivalIntercult77 View more",
+    "_rawDate": "2027-12-17"
+  },
+  {
+    "id": 2038,
     "cat": "Food & Drink",
     "date": "February",
     "title": "Cabaret Odyssea",
@@ -1667,9 +1595,9 @@
     "_rawDate": "2027-02-14"
   },
   {
-    "id": 2001,
+    "id": 2039,
     "cat": "Market",
-    "date": "Today",
+    "date": "December",
     "title": "SWANA Christmas Market | Year-End Market (Southwest Asia and North Africa)",
     "venue": "GC Pianofabriek",
     "addr": "GC Pianofabriek, Belgium",
@@ -1688,34 +1616,10 @@
     "lng": 4.3525,
     "neighbourhood": "Centre",
     "desc": "Next date: Sat 19 December SWANA Christmas Market | Year-End Market (Southwest Asia and North Africa) Free Markets & flea marketsGC Pianofabriek View more",
-    "_rawDate": "2026-12-19"
+    "_rawDate": "2027-12-19"
   },
   {
-    "id": 2002,
-    "cat": "Food & Drink",
-    "date": "Today",
-    "title": "Create you own illuminated greeting card : open workshop",
-    "venue": "KBR",
-    "addr": "KBR, Belgium",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 20,
-    "emoji": "🍕",
-    "color": "#F4C87A",
-    "tags": [
-      "Food",
-      "Social"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Create-you-own-illuminated-greeting-card-open-workshop.5700029816",
-    "lat": 50.8432758,
-    "lng": 4.356757,
-    "neighbourhood": "Centre",
-    "desc": "Next date: Sat 19 December 2026 Create you own illuminated greeting card : open workshop €11 Courses and workshopsKBR View more",
-    "_rawDate": "2026-12-19"
-  },
-  {
-    "id": 2003,
+    "id": 2040,
     "cat": "Festival",
     "date": "Next Month",
     "title": "Light festival Floridylle - The Wonderful Water World",
@@ -1739,7 +1643,7 @@
     "_rawDate": "2027-01-02"
   },
   {
-    "id": 2004,
+    "id": 2041,
     "cat": "Market",
     "date": "Next Month",
     "title": "Village de Noël Saint-Job",
@@ -1756,14 +1660,14 @@
     ],
     "source": "Agenda Brussels",
     "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Village-de-Noel-Saint-Job.5700029247",
-    "lat": 50.7938048,
-    "lng": 4.3664482,
+    "lat": 50.7936335,
+    "lng": 4.3665842,
     "neighbourhood": "Centre",
     "desc": "Until Sun 03 January 2027 Village de Noël Saint-Job Free Markets & flea marketsPlace Saint-Job View more",
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2005,
+    "id": 2042,
     "cat": "Market",
     "date": "Next Month",
     "title": "Winter Wonders",
@@ -1787,7 +1691,7 @@
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2006,
+    "id": 2043,
     "cat": "Market",
     "date": "Next Month",
     "title": "Basque pelota - Introduction to Basque games and sports for all - Winter Wonders",
@@ -1811,7 +1715,7 @@
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2007,
+    "id": 2044,
     "cat": "Festival",
     "date": "December",
     "title": "ILLEGAAL DJIPSIES #15 – BIRTHDAYZ EDITION",
@@ -1837,7 +1741,7 @@
     "_rawDate": "2027-12-12"
   },
   {
-    "id": 2008,
+    "id": 2045,
     "cat": "Festival",
     "date": "December",
     "title": "TURKISH KEBAP – THE LAST CONCERT",
@@ -1863,7 +1767,7 @@
     "_rawDate": "2027-12-11"
   },
   {
-    "id": 2009,
+    "id": 2046,
     "cat": "Festival",
     "date": "December",
     "title": "ILLEGAAL FEESTJE",
@@ -1889,7 +1793,7 @@
     "_rawDate": "2027-12-05"
   },
   {
-    "id": 2010,
+    "id": 2047,
     "cat": "Festival",
     "date": "Next Month",
     "title": "HUGEL 16 Jan 27",
