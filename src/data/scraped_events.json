@@ -2,7 +2,7 @@
   {
     "id": 1107,
     "cat": "Culture",
-    "date": "Tomorrow",
+    "date": "Today",
     "title": "Ai Weiwei's Turandot - Maxim Derevianko",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
@@ -26,7 +26,7 @@
   {
     "id": 1310,
     "cat": "Festival",
-    "date": "Tomorrow",
+    "date": "Next Week",
     "title": "FCKNYE Festival",
     "venue": "FCKNYE Festival",
     "addr": "FCKNYE Festival, Belgium",
@@ -45,12 +45,12 @@
     "lng": 4.3525,
     "neighbourhood": "Centre",
     "desc": "Wed 30 December 2026 — Fri 01 January 2027 FCKNYE Festival FestivalFCKNYE Festival View more",
-    "_rawDate": "2026-12-30"
+    "_rawDate": "2027-01-01"
   },
   {
     "id": 1420,
     "cat": "Nightlife",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Visit of the Erasmushouse and the Beguinage",
     "venue": "Brussels",
     "addr": "Brussels, Belgium",
@@ -74,7 +74,7 @@
   {
     "id": 1462,
     "cat": "Nightlife",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "A tasty travel into the world of chocolate",
     "venue": "Brussels",
     "addr": "Brussels, Belgium",
@@ -98,7 +98,7 @@
   {
     "id": 1464,
     "cat": "Food & Drink",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Combiticket Best of Belgium",
     "venue": "Belgium Beer World, Choco-Story, Comics Art Museum & Frietmuseum",
     "addr": "Belgium Beer World, Choco-Story, Comics Art Museum & Frietmuseum, Belgium",
@@ -122,7 +122,7 @@
   {
     "id": 1500,
     "cat": "Culture",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Fireworks New Year's Eve 2027",
     "venue": "Atomium",
     "addr": "Atomium, 1020 Brussels",
@@ -146,7 +146,7 @@
   {
     "id": 1550,
     "cat": "Nightlife",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "GELATINA NYE &#8211; NOCHEVIEJA",
     "venue": "LaVallée",
     "addr": "Rue Adolphe Lavallée 39, 1080 Molenbeek, Brussels",
@@ -172,7 +172,7 @@
   {
     "id": 1588,
     "cat": "Nightlife",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Fuse presents: NYE w/ Len Faki & Steffi",
     "venue": "Fuse",
     "addr": "Rue Blaes 208, 1000 Brussels",
@@ -197,7 +197,7 @@
   {
     "id": 1631,
     "cat": "Sports",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Adventure Golf",
     "venue": "DROHME Park",
     "addr": "DROHME Park, Belgium",
@@ -221,7 +221,7 @@
   {
     "id": 1839,
     "cat": "Festival",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Gudula26",
     "venue": "Cathedrale Saints Michel et Gudule",
     "addr": "Cathedrale Saints Michel et Gudule, Belgium",
@@ -245,7 +245,7 @@
   {
     "id": 2006,
     "cat": "Culture",
-    "date": "Next Week",
+    "date": "Tomorrow",
     "title": "Le Grand Noël des Animaux (4+)",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
@@ -267,60 +267,12 @@
     "_rawDate": "2026-12-31"
   },
   {
-    "id": 2029,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "“DUNE”: PART THREE",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.DUNE-PART-THREE.595645",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 22 December “DUNE”: PART THREE €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2079,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Changer L’eau des Fleurs",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Changer-L-eau-des-Fleurs.598323",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Changer L’eau des Fleurs €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2080,
+    "id": 2216,
     "cat": "Music",
     "date": "Tonight",
-    "title": "I Play Rocky",
-    "venue": "Brussels",
-    "addr": "Brussels, Belgium",
+    "title": "Opéra Punk • Brut Movement",
+    "venue": "Théâtre National Wallonie-Bruxelles",
+    "addr": "Théâtre National Wallonie-Bruxelles, Belgium",
     "time": "20:00",
     "startH": 20,
     "endH": 23,
@@ -331,159 +283,15 @@
       "Live Music"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "",
-    "lat": 50.8503,
-    "lng": 4.3517,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Opera-Punk-Brut-Movement.597653",
+    "lat": 50.8547606,
+    "lng": 4.3550879,
     "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December I Play Rocky €12",
-    "_rawDate": "2026-12-29"
+    "desc": "Until Wed 30 December Opéra Punk · Brut Movement ShowThéâtre National Wallonie-Bruxelles View more",
+    "_rawDate": "2026-12-30"
   },
   {
-    "id": 2111,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "The Only Living Pickpocket in New York",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.The-Only-Living-Pickpocket-in-New-York.597260",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December The Only Living Pickpocket in New York €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2112,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Le Faux Soir",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Le-Faux-Soir.598070",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Le Faux Soir €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2149,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Wild Horse Nine",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Wild-Horse-Nine.597414",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Wild Horse Nine €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2184,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Asterix and The Kingdom of Nubia",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Asterix-and-The-Kingdom-of-Nubia.598097",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Asterix and The Kingdom of Nubia €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2185,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Wildwood",
-    "venue": "Cinema Galeries",
-    "addr": "Cinema Galeries, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Wildwood.598364",
-    "lat": 50.847498,
-    "lng": 4.3545281,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Wildwood €10.2 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2186,
-    "cat": "Arts",
-    "date": "Today",
-    "title": "Mouse",
-    "venue": "Cinéma Aventure",
-    "addr": "Cinéma Aventure, Belgium",
-    "time": "11:00",
-    "startH": 11,
-    "endH": 18,
-    "emoji": "🎬",
-    "color": "#6C63FF",
-    "tags": [
-      "Cinema",
-      "Comedy"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Mouse.599289",
-    "lat": 50.8483577,
-    "lng": 4.3528386,
-    "neighbourhood": "Centre",
-    "desc": "Until Tue 29 December Mouse €12 CinemaCinéma Aventure View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2187,
+    "id": 2217,
     "cat": "Music",
     "date": "Next Month",
     "title": "Carolina Deslandes",
@@ -508,7 +316,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 2188,
+    "id": 2218,
     "cat": "Music",
     "date": "Next Month",
     "title": "Gwenifer Raymond",
@@ -533,7 +341,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 2189,
+    "id": 2219,
     "cat": "Music",
     "date": "Next Month",
     "title": "Body Horror",
@@ -558,7 +366,7 @@
     "_rawDate": "2027-01-20"
   },
   {
-    "id": 2190,
+    "id": 2220,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Main Phase & Cormac",
@@ -583,7 +391,7 @@
     "_rawDate": "2027-01-15"
   },
   {
-    "id": 2191,
+    "id": 2221,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
@@ -608,7 +416,7 @@
     "_rawDate": "2027-01-16"
   },
   {
-    "id": 2192,
+    "id": 2222,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
@@ -633,7 +441,7 @@
     "_rawDate": "2027-01-22"
   },
   {
-    "id": 2193,
+    "id": 2223,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Colin Benders (live all night long)",
@@ -658,7 +466,7 @@
     "_rawDate": "2027-01-23"
   },
   {
-    "id": 2194,
+    "id": 2224,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Fuse presents: Nicolaz Lutz, Sugar Free & Carl H",
@@ -683,7 +491,7 @@
     "_rawDate": "2027-01-29"
   },
   {
-    "id": 2195,
+    "id": 2225,
     "cat": "Culture",
     "date": "March",
     "title": "William Kentridge",
@@ -707,7 +515,7 @@
     "_rawDate": "2027-03-07"
   },
   {
-    "id": 2196,
+    "id": 2226,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Jean Brusselmans",
@@ -731,7 +539,7 @@
     "_rawDate": "2027-01-31"
   },
   {
-    "id": 2197,
+    "id": 2227,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Edith Dekyndt x Cristóbal Balenciaga",
@@ -755,7 +563,7 @@
     "_rawDate": "2027-01-31"
   },
   {
-    "id": 2198,
+    "id": 2228,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Central. Never Alone",
@@ -779,7 +587,7 @@
     "_rawDate": "2027-01-24"
   },
   {
-    "id": 2199,
+    "id": 2229,
     "cat": "Arts",
     "date": "This Weekend",
     "title": "Iron Boy - Louis Clichy (7+)",
@@ -803,7 +611,7 @@
     "_rawDate": "2027-01-02"
   },
   {
-    "id": 2200,
+    "id": 2230,
     "cat": "Arts",
     "date": "This Weekend",
     "title": "The Circus - Charles Chaplin (6+)",
@@ -827,10 +635,10 @@
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2201,
+    "id": 2231,
     "cat": "Arts",
-    "date": "This Weekend",
-    "title": "Dao - Alain Gomis",
+    "date": "Next Month",
+    "title": "Donn Dancer of the XXth Century - Florencia Dávila & Mariano Baez",
     "venue": "Bozar",
     "addr": "Rue Ravenstein 23, 1000 Brussels",
     "time": "11:00",
@@ -843,15 +651,15 @@
       "Film"
     ],
     "source": "Bozar",
-    "officialEventLink": "https://www.bozar.be/en/calendar/dao-alain-gomis",
+    "officialEventLink": "https://www.bozar.be/en/calendar/donn-dancer-xxth-century-florencia-davila-mariano-baez",
     "lat": 50.8445,
     "lng": 4.3609,
     "neighbourhood": "Centre",
     "desc": "Films",
-    "_rawDate": "2027-01-02"
+    "_rawDate": "2027-01-17"
   },
   {
-    "id": 2202,
+    "id": 2232,
     "cat": "Culture",
     "date": "Next Week",
     "title": "Up4North",
@@ -875,7 +683,7 @@
     "_rawDate": "2027-01-04"
   },
   {
-    "id": 2203,
+    "id": 2233,
     "cat": "Music",
     "date": "Next Month",
     "title": "Brussels Jazz Festival 2027",
@@ -899,7 +707,7 @@
     "_rawDate": "2027-01-14"
   },
   {
-    "id": 2204,
+    "id": 2234,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Gallé, Majorelle, Tiffany & Co. The Hannon Family Collection.",
@@ -923,7 +731,7 @@
     "_rawDate": "2027-01-15"
   },
   {
-    "id": 2205,
+    "id": 2235,
     "cat": "Music",
     "date": "Next Month",
     "title": "Bandiet ! Bandiet ! Kids' festival",
@@ -947,7 +755,7 @@
     "_rawDate": "2027-01-19"
   },
   {
-    "id": 2206,
+    "id": 2236,
     "cat": "Culture",
     "date": "Next Month",
     "title": "ceramic brussels",
@@ -971,7 +779,7 @@
     "_rawDate": "2027-01-20"
   },
   {
-    "id": 2207,
+    "id": 2237,
     "cat": "Culture",
     "date": "Next Month",
     "title": "Ula Sickle",
@@ -995,7 +803,7 @@
     "_rawDate": "2027-01-21"
   },
   {
-    "id": 2208,
+    "id": 2238,
     "cat": "Culture",
     "date": "Next Month",
     "title": "PhotoBrussels Festival",
@@ -1019,7 +827,7 @@
     "_rawDate": "2027-01-21"
   },
   {
-    "id": 2209,
+    "id": 2239,
     "cat": "Festival",
     "date": "Next Month",
     "title": "Total Immersion",
@@ -1043,7 +851,7 @@
     "_rawDate": "2027-01-24"
   },
   {
-    "id": 2210,
+    "id": 2240,
     "cat": "Festival",
     "date": "Next Month",
     "title": "La Semaine du Son.Oor",
@@ -1067,7 +875,7 @@
     "_rawDate": "2027-01-25"
   },
   {
-    "id": 2211,
+    "id": 2241,
     "cat": "Festival",
     "date": "February",
     "title": "Stravinsky Festival",
@@ -1091,7 +899,7 @@
     "_rawDate": "2027-02-02"
   },
   {
-    "id": 2212,
+    "id": 2242,
     "cat": "Festival",
     "date": "February",
     "title": "Flagey Piano Days 2027",
@@ -1115,7 +923,7 @@
     "_rawDate": "2027-02-10"
   },
   {
-    "id": 2213,
+    "id": 2243,
     "cat": "Festival",
     "date": "February",
     "title": "Bright Brussels Festival",
@@ -1139,7 +947,7 @@
     "_rawDate": "2027-02-11"
   },
   {
-    "id": 2214,
+    "id": 2244,
     "cat": "Festival",
     "date": "February",
     "title": "Anima Festival",
@@ -1163,10 +971,10 @@
     "_rawDate": "2027-02-19"
   },
   {
-    "id": 2215,
+    "id": 2245,
     "cat": "Arts",
     "date": "Today",
-    "title": "Paper Tiger",
+    "title": "Armageddon Time",
     "venue": "Flagey",
     "addr": "Flagey, Belgium",
     "time": "11:00",
@@ -1179,44 +987,68 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Paper-Tiger.597197",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Armageddon-Time.597850",
     "lat": 50.8278557,
     "lng": 4.372152,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December Paper Tiger €10.5 CinemaFlagey View more",
-    "_rawDate": "2026-12-29"
-  },
-  {
-    "id": 2216,
-    "cat": "Music",
-    "date": "Tomorrow",
-    "title": "Opéra Punk • Brut Movement",
-    "venue": "Théâtre National Wallonie-Bruxelles",
-    "addr": "Théâtre National Wallonie-Bruxelles, Belgium",
-    "time": "20:00",
-    "startH": 20,
-    "endH": 23,
-    "emoji": "🎸",
-    "color": "#C77DFF",
-    "tags": [
-      "Rock",
-      "Live Music"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Opera-Punk-Brut-Movement.597653",
-    "lat": 50.8547606,
-    "lng": 4.3550879,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 30 December Opéra Punk · Brut Movement ShowThéâtre National Wallonie-Bruxelles View more",
+    "desc": "Wed 30 December Armageddon Time €10.5 CinemaFlagey View more",
     "_rawDate": "2026-12-30"
   },
   {
-    "id": 2217,
+    "id": 2246,
+    "cat": "Arts",
+    "date": "Today",
+    "title": "Lucy Lost",
+    "venue": "Flagey",
+    "addr": "Flagey, Belgium",
+    "time": "11:00",
+    "startH": 11,
+    "endH": 18,
+    "emoji": "🎬",
+    "color": "#6C63FF",
+    "tags": [
+      "Cinema",
+      "Comedy"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Lucy-Lost.596435",
+    "lat": 50.8278557,
+    "lng": 4.372152,
+    "neighbourhood": "Centre",
+    "desc": "Wed 30 December Lucy Lost €10.5 CinemaFlagey View more",
+    "_rawDate": "2026-12-30"
+  },
+  {
+    "id": 2247,
+    "cat": "Arts",
+    "date": "Today",
+    "title": "Club Kid",
+    "venue": "Flagey",
+    "addr": "Flagey, Belgium",
+    "time": "11:00",
+    "startH": 11,
+    "endH": 18,
+    "emoji": "🎬",
+    "color": "#6C63FF",
+    "tags": [
+      "Cinema",
+      "Comedy"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Club-Kid.597141",
+    "lat": 50.8278557,
+    "lng": 4.372152,
+    "neighbourhood": "Centre",
+    "desc": "Wed 30 December Club Kid €10.5 CinemaFlagey View more",
+    "_rawDate": "2026-12-30"
+  },
+  {
+    "id": 2248,
     "cat": "Music",
     "date": "Tonight",
-    "title": "CHRISTMAS JAZZ QUINTET",
-    "venue": "The Music Village",
-    "addr": "The Music Village, Belgium",
+    "title": "Bizon Blues Concert: Marco Wagner (USA)",
+    "venue": "Café Bizon",
+    "addr": "Café Bizon, Belgium",
     "time": "20:00",
     "startH": 20,
     "endH": 23,
@@ -1227,18 +1059,18 @@
       "Live Music"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.CHRISTMAS-JAZZ-QUINTET.597053",
-    "lat": 50.8469359,
-    "lng": 4.3509854,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Bizon-Blues-Concert-Marco-Wagner-USA.5700029756",
+    "lat": 50.848478,
+    "lng": 4.3478208,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December CHRISTMAS JAZZ QUINTET ConcertThe Music Village View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Wed 30 December Bizon Blues Concert: Marco Wagner (USA) Free ConcertCafé Bizon View more",
+    "_rawDate": "2026-12-30"
   },
   {
-    "id": 2218,
+    "id": 2249,
     "cat": "Music",
     "date": "Tonight",
-    "title": "BLITZ TOURNAMENT!",
+    "title": "Pump Up The Jam with Tomas Rivera",
     "venue": "Toots Jazz Club",
     "addr": "Toots Jazz Club, Belgium",
     "time": "20:00",
@@ -1251,18 +1083,42 @@
       "Live Music"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.BLITZ-TOURNAMENT.598180",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Pump-Up-The-Jam-with-Tomas-Rivera.598181",
     "lat": 50.8460962,
     "lng": 4.3528282,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December BLITZ TOURNAMENT! VariousToots Jazz Club View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Wed 30 December Pump Up The Jam with Tomas Rivera ConcertToots Jazz Club View more",
+    "_rawDate": "2026-12-30"
   },
   {
-    "id": 2219,
+    "id": 2250,
+    "cat": "Music",
+    "date": "Tonight",
+    "title": "Odone/Riahi/Pecoraro Trio",
+    "venue": "The Music Village",
+    "addr": "The Music Village, Belgium",
+    "time": "20:00",
+    "startH": 20,
+    "endH": 23,
+    "emoji": "🎵",
+    "color": "#8E7DBE",
+    "tags": [
+      "Concert",
+      "Live Music"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Odone-Riahi-Pecoraro-Trio.597089",
+    "lat": 50.8469359,
+    "lng": 4.3509854,
+    "neighbourhood": "Centre",
+    "desc": "Wed 30 December Odone/Riahi/Pecoraro Trio ConcertThe Music Village View more",
+    "_rawDate": "2026-12-30"
+  },
+  {
+    "id": 2251,
     "cat": "Arts",
-    "date": "Today",
-    "title": "Shana",
+    "date": "Tomorrow",
+    "title": "Expat Cinema : Le Corset",
     "venue": "Cinema Galeries",
     "addr": "Cinema Galeries, Belgium",
     "time": "11:00",
@@ -1275,20 +1131,20 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Shana.598368",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Expat-Cinema-Le-Corset.597024",
     "lat": 50.847498,
     "lng": 4.3545281,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December Shana €10.5 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Until Thu 31 December Expat Cinema : Le Corset €10.2 CinemaCinema Galeries View more",
+    "_rawDate": "2026-12-31"
   },
   {
-    "id": 2220,
+    "id": 2252,
     "cat": "Arts",
     "date": "Today",
-    "title": "Club Kid",
-    "venue": "Cinema Galeries",
-    "addr": "Cinema Galeries, Belgium",
+    "title": "Iron Boy - Louis Clichy (7+)",
+    "venue": "Bozar - Centre for Fine Arts",
+    "addr": "Bozar - Centre for Fine Arts, Belgium",
     "time": "11:00",
     "startH": 11,
     "endH": 18,
@@ -1299,20 +1155,20 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Club-Kid.597650",
-    "lat": 50.847498,
-    "lng": 4.3545281,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Iron-Boy-Louis-Clichy-7.597381",
+    "lat": 50.8436929,
+    "lng": 4.3598098,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December Club Kid €10.2 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Next date: Wed 30 December 2026 Iron Boy - Louis Clichy (7+) CinemaBozar - Centre for Fine Arts View more",
+    "_rawDate": "2026-12-30"
   },
   {
-    "id": 2221,
+    "id": 2253,
     "cat": "Arts",
     "date": "Today",
-    "title": "VF Billie, à la croisée des mondes",
-    "venue": "Cinema Galeries",
-    "addr": "Cinema Galeries, Belgium",
+    "title": "Mouse",
+    "venue": "Cinéma Aventure",
+    "addr": "Cinéma Aventure, Belgium",
     "time": "11:00",
     "startH": 11,
     "endH": 18,
@@ -1323,20 +1179,20 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.VF-Billie-a-la-croisee-des-mondes.597917",
-    "lat": 50.847498,
-    "lng": 4.3545281,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Mouse.599289",
+    "lat": 50.8483577,
+    "lng": 4.3528386,
     "neighbourhood": "Centre",
-    "desc": "Tue 29 December VF Billie, à la croisée des mondes €10.2 CinemaCinema Galeries View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Next date: Wed 30 December 2026 Mouse €12 CinemaCinéma Aventure View more",
+    "_rawDate": "2026-12-30"
   },
   {
-    "id": 2222,
+    "id": 2254,
     "cat": "Arts",
-    "date": "Today",
-    "title": "The Lost City of Z",
-    "venue": "Flagey",
-    "addr": "Flagey, Belgium",
+    "date": "This Weekend",
+    "title": "“DUNE”: PART THREE",
+    "venue": "Cinéma Aventure",
+    "addr": "Cinéma Aventure, Belgium",
     "time": "11:00",
     "startH": 11,
     "endH": 18,
@@ -1347,39 +1203,63 @@
       "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.The-Lost-City-of-Z.597879",
-    "lat": 50.8278557,
-    "lng": 4.372152,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.DUNE-PART-THREE.595645",
+    "lat": 50.8483577,
+    "lng": 4.3528386,
     "neighbourhood": "Centre",
-    "desc": "Next date: Tue 29 December 2026 The Lost City of Z €10.5 CinemaFlagey View more",
-    "_rawDate": "2026-12-29"
+    "desc": "Until Sun 03 January 2027 “DUNE”: PART THREE €12 CinemaCinéma Aventure View more",
+    "_rawDate": "2027-01-03"
   },
   {
-    "id": 2223,
-    "cat": "Food & Drink",
-    "date": "February",
-    "title": "Cabaret Odyssea",
-    "venue": "Gare Maritime - Tour & Taxis",
-    "addr": "Tour & Taxis, 1000 Brussels",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 20,
-    "emoji": "🍹",
-    "color": "#F4C87A",
+    "id": 2255,
+    "cat": "Arts",
+    "date": "This Weekend",
+    "title": "Hexed",
+    "venue": "Cinéma Aventure",
+    "addr": "Cinéma Aventure, Belgium",
+    "time": "11:00",
+    "startH": 11,
+    "endH": 18,
+    "emoji": "🎬",
+    "color": "#6C63FF",
     "tags": [
-      "Drinks",
-      "Social"
+      "Cinema",
+      "Comedy"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Cabaret-Odyssea.5700028242",
-    "lat": 50.8676,
-    "lng": 4.3427,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Hexed.597933",
+    "lat": 50.8483577,
+    "lng": 4.3528386,
     "neighbourhood": "Centre",
-    "desc": "Until Sun 14 February 2027 Cabaret Odyssea FestivalGare Maritime - Tour & Taxis View more",
-    "_rawDate": "2027-02-14"
+    "desc": "Until Sun 03 January 2027 Hexed €12 CinemaCinéma Aventure View more",
+    "_rawDate": "2027-01-03"
   },
   {
-    "id": 2224,
+    "id": 2256,
+    "cat": "Arts",
+    "date": "This Weekend",
+    "title": "La bola negra",
+    "venue": "Cinéma Aventure",
+    "addr": "Cinéma Aventure, Belgium",
+    "time": "11:00",
+    "startH": 11,
+    "endH": 18,
+    "emoji": "🎬",
+    "color": "#6C63FF",
+    "tags": [
+      "Cinema",
+      "Comedy"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.La-bola-negra.598655",
+    "lat": 50.8483577,
+    "lng": 4.3528386,
+    "neighbourhood": "Centre",
+    "desc": "Until Sun 03 January 2027 La bola negra €12 CinemaCinéma Aventure View more",
+    "_rawDate": "2027-01-03"
+  },
+  {
+    "id": 2257,
     "cat": "Market",
     "date": "This Weekend",
     "title": "Village de Noël Saint-Job",
@@ -1396,14 +1276,14 @@
     ],
     "source": "Agenda Brussels",
     "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Village-de-Noel-Saint-Job.5700029247",
-    "lat": 50.7938048,
-    "lng": 4.3664482,
+    "lat": 50.7947571,
+    "lng": 4.3668992,
     "neighbourhood": "Centre",
     "desc": "Until Sun 03 January 2027 Village de Noël Saint-Job Free Markets & flea marketsPlace Saint-Job View more",
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2225,
+    "id": 2258,
     "cat": "Music",
     "date": "March",
     "title": "Identita - The Story of Czech Graphic Design",
@@ -1427,7 +1307,7 @@
     "_rawDate": "2027-03-07"
   },
   {
-    "id": 2226,
+    "id": 2259,
     "cat": "Market",
     "date": "This Weekend",
     "title": "Winter Wonders",
@@ -1451,7 +1331,31 @@
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2227,
+    "id": 2260,
+    "cat": "Music",
+    "date": "February",
+    "title": "Juvenilia – 100 ans de typographie et de livres à La Cambre",
+    "venue": "Brussels",
+    "addr": "Brussels, Belgium",
+    "time": "20:00",
+    "startH": 20,
+    "endH": 23,
+    "emoji": "🎤",
+    "color": "#F7CFD8",
+    "tags": [
+      "Pop",
+      "Live Music"
+    ],
+    "source": "Agenda Brussels",
+    "officialEventLink": "",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "neighbourhood": "Centre",
+    "desc": "Until Sun 14 February 2027 Juvenilia – 100 ans de typographie et de livres à La Cambre",
+    "_rawDate": "2027-02-14"
+  },
+  {
+    "id": 2261,
     "cat": "Food & Drink",
     "date": "Next Week",
     "title": "The Great Wall of Hebei: Images of a World Heritage Site in China",
@@ -1475,55 +1379,31 @@
     "_rawDate": "2027-01-04"
   },
   {
-    "id": 2228,
-    "cat": "Music",
+    "id": 2262,
+    "cat": "Market",
     "date": "This Weekend",
-    "title": "Ali Cherri - 'Soul Witness'",
-    "venue": "Brussels",
-    "addr": "Brussels, Belgium",
-    "time": "20:00",
-    "startH": 20,
-    "endH": 23,
-    "emoji": "🎤",
-    "color": "#F7CFD8",
+    "title": "Basque pelota - Introduction to Basque games and sports for all - Winter Wonders",
+    "venue": "Place de la Bourse",
+    "addr": "Place de la Bourse, Belgium",
+    "time": "10:00",
+    "startH": 10,
+    "endH": 17,
+    "emoji": "🛍️",
+    "color": "#F4C87A",
     "tags": [
-      "Pop",
-      "Live Music"
+      "Market",
+      "Outdoors"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "",
-    "lat": 50.8503,
-    "lng": 4.3517,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Basque-pelota-Introduction-to-Basque-games-and-sports-for-all-Winter-Wonders.5700029590",
+    "lat": 50.8483105,
+    "lng": 4.3495925,
     "neighbourhood": "Centre",
-    "desc": "Until Sun 03 January 2027 Ali Cherri - 'Soul Witness' €12",
+    "desc": "Until Sun 03 January 2027 Basque pelota - Introduction to Basque games and sports for all - Winter Wonders Free AnimationsPlace de la Bourse View more",
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2229,
-    "cat": "Food & Drink",
-    "date": "February",
-    "title": "Marc Barbay - 'Hors Castes ; entre mythes et réalités'",
-    "venue": "Brussels",
-    "addr": "Brussels, Belgium",
-    "time": "12:00",
-    "startH": 12,
-    "endH": 20,
-    "emoji": "🍹",
-    "color": "#F4C87A",
-    "tags": [
-      "Drinks",
-      "Social"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "",
-    "lat": 50.8503,
-    "lng": 4.3517,
-    "neighbourhood": "Centre",
-    "desc": "Until Sun 21 February 2027 Marc Barbay - 'Hors Castes ; entre mythes et réalités'",
-    "_rawDate": "2027-02-21"
-  },
-  {
-    "id": 2230,
+    "id": 2263,
     "cat": "Market",
     "date": "This Weekend",
     "title": "Brussels Christmas market: On the Trail of the Christmas Bear",
@@ -1547,199 +1427,79 @@
     "_rawDate": "2027-01-03"
   },
   {
-    "id": 2231,
-    "cat": "Music",
-    "date": "Next Month",
-    "title": "Expo pop-up COWARD",
+    "id": 2264,
+    "cat": "Food & Drink",
+    "date": "February",
+    "title": "Marc Barbay - 'Hors Castes ; entre mythes et réalités'",
     "venue": "Brussels",
     "addr": "Brussels, Belgium",
-    "time": "20:00",
-    "startH": 20,
-    "endH": 23,
-    "emoji": "🎤",
-    "color": "#F7CFD8",
+    "time": "12:00",
+    "startH": 12,
+    "endH": 20,
+    "emoji": "🍹",
+    "color": "#F4C87A",
     "tags": [
-      "Pop",
-      "Live Music"
+      "Drinks",
+      "Social"
     ],
     "source": "Agenda Brussels",
     "officialEventLink": "",
     "lat": 50.8503,
     "lng": 4.3517,
     "neighbourhood": "Centre",
-    "desc": "Until Sun 31 January 2027 Expo pop-up COWARD €12",
-    "_rawDate": "2027-01-31"
+    "desc": "Until Sun 21 February 2027 Marc Barbay - 'Hors Castes ; entre mythes et réalités'",
+    "_rawDate": "2027-02-21"
   },
   {
-    "id": 2232,
-    "cat": "Sports",
+    "id": 2265,
+    "cat": "Wellness",
     "date": "June",
-    "title": "Boomerboks",
-    "venue": "GC De Markten",
-    "addr": "GC De Markten, Belgium",
+    "title": "Pilates: GOLD-kaart",
+    "venue": "GC De Kroon",
+    "addr": "GC De Kroon, Belgium",
     "time": "10:00",
     "startH": 10,
     "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
+    "emoji": "🧘",
+    "color": "#A6D6D6",
     "tags": [
-      "Sports",
-      "Active"
+      "Wellness",
+      "Lowkey"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Boomerboks.593728",
-    "lat": 50.8467,
-    "lng": 4.3525,
+    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Pilates-GOLD-kaart.593725",
+    "lat": 50.8615927,
+    "lng": 4.2923263,
     "neighbourhood": "Centre",
-    "desc": "Until Tue 29 June 2027 Boomerboks €35 SportGC De Markten View more",
-    "_rawDate": "2027-06-29"
+    "desc": "Until Wed 30 June 2027 Pilates: GOLD-kaart €35 SportGC De Kroon View more",
+    "_rawDate": "2027-06-30"
   },
   {
-    "id": 2233,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Sportacademie Schaarbeek op woensdag",
-    "venue": "Sportzaal Emmanuel Hiel",
-    "addr": "Sportzaal Emmanuel Hiel, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
+    "id": 2266,
+    "cat": "Nightlife",
+    "date": "March",
+    "title": "Houses in Comic Strips",
+    "venue": "Brussels",
+    "addr": "Brussels, Belgium",
+    "time": "23:00",
+    "startH": 23,
+    "endH": 26,
+    "emoji": "⚡",
+    "color": "#7B2FBE",
     "tags": [
-      "Sports",
-      "Active"
+      "Techno",
+      "Electronic"
     ],
     "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Sportacademie-Schaarbeek-op-woensdag.597455",
-    "lat": 50.8467,
-    "lng": 4.3525,
+    "officialEventLink": "",
+    "lat": 50.8503,
+    "lng": 4.3517,
     "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Sportacademie Schaarbeek op woensdag €95 SportSportzaal Emmanuel Hiel View more",
-    "_rawDate": "2027-05-26"
+    "desc": "Until Sun 07 March 2027 Houses in Comic Strips €9",
+    "_rawDate": "2027-03-07"
   },
   {
-    "id": 2234,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Sportacademie Nieuwland op woensdag",
-    "venue": "Campus Nieuwland",
-    "addr": "Campus Nieuwland, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
-    "tags": [
-      "Sports",
-      "Active"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Sportacademie-Nieuwland-op-woensdag.597456",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Sportacademie Nieuwland op woensdag €95 SportCampus Nieuwland View more",
-    "_rawDate": "2027-05-26"
-  },
-  {
-    "id": 2235,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Sportacademie Koekelberg op woensdag",
-    "venue": "Comenius-site Koekelberg",
-    "addr": "Comenius-site Koekelberg, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
-    "tags": [
-      "Sports",
-      "Active"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Sportacademie-Koekelberg-op-woensdag.597457",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Sportacademie Koekelberg op woensdag €95 SportComenius-site Koekelberg View more",
-    "_rawDate": "2027-05-26"
-  },
-  {
-    "id": 2236,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Multimove Schaarbeek op woensdag",
-    "venue": "Sportzaal Emmanuel Hiel",
-    "addr": "Sportzaal Emmanuel Hiel, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
-    "tags": [
-      "Sports",
-      "Active"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Multimove-Schaarbeek-op-woensdag.597459",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Multimove Schaarbeek op woensdag €95 SportSportzaal Emmanuel Hiel View more",
-    "_rawDate": "2027-05-26"
-  },
-  {
-    "id": 2237,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Multimove Nieuwland op woensdag",
-    "venue": "Campus Nieuwland",
-    "addr": "Campus Nieuwland, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
-    "tags": [
-      "Sports",
-      "Active"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Multimove-Nieuwland-op-woensdag.597460",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Multimove Nieuwland op woensdag €95 SportCampus Nieuwland View more",
-    "_rawDate": "2027-05-26"
-  },
-  {
-    "id": 2238,
-    "cat": "Sports",
-    "date": "May",
-    "title": "Multimove Koekelberg op woensdag",
-    "venue": "Comenius-site Koekelberg",
-    "addr": "Comenius-site Koekelberg, Belgium",
-    "time": "10:00",
-    "startH": 10,
-    "endH": 13,
-    "emoji": "👟",
-    "color": "#90E0EF",
-    "tags": [
-      "Sports",
-      "Active"
-    ],
-    "source": "Agenda Brussels",
-    "officialEventLink": "https://www.visit.brussels/fr/visiteurs/agenda/event-detail.Multimove-Koekelberg-op-woensdag.597462",
-    "lat": 50.8467,
-    "lng": 4.3525,
-    "neighbourhood": "Centre",
-    "desc": "Until Wed 26 May 2027 Multimove Koekelberg op woensdag €95 SportComenius-site Koekelberg View more",
-    "_rawDate": "2027-05-26"
-  },
-  {
-    "id": 2239,
+    "id": 2267,
     "cat": "Nightlife",
     "date": "Next Month",
     "title": "Cabaret 404",
@@ -1765,7 +1525,7 @@
     "_rawDate": "2027-01-27"
   },
   {
-    "id": 2240,
+    "id": 2268,
     "cat": "Festival",
     "date": "December",
     "title": "ILLEGAAL DJIPSIES #15 – BIRTHDAYZ EDITION",
@@ -1791,7 +1551,7 @@
     "_rawDate": "2027-12-12"
   },
   {
-    "id": 2241,
+    "id": 2269,
     "cat": "Festival",
     "date": "December",
     "title": "TURKISH KEBAP – THE LAST CONCERT",
@@ -1817,7 +1577,7 @@
     "_rawDate": "2027-12-11"
   },
   {
-    "id": 2242,
+    "id": 2270,
     "cat": "Festival",
     "date": "December",
     "title": "ILLEGAAL FEESTJE",
@@ -1843,7 +1603,7 @@
     "_rawDate": "2027-12-05"
   },
   {
-    "id": 2243,
+    "id": 2271,
     "cat": "Festival",
     "date": "Next Month",
     "title": "HUGEL 16 Jan 27",
